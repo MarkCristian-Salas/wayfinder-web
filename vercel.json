@@ -1,5 +1,0 @@
-{
-  "redirects": [
-    { "source": "/", "destination": "/pages/homepage.html", "permanent": true }
-  ]
-}
