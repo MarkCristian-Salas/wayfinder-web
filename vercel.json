@@ -1,5 +1,5 @@
 {
-  "rewrites": [
-    { "source": "/", "destination": "/pages/homepage.html" }
+  "redirects": [
+    { "source": "/", "destination": "/pages/homepage.html", "permanent": true }
   ]
 }
